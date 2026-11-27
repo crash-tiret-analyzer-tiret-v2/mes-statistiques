@@ -1,0 +1,6 @@
+historique.csv
+historique_sauvegarde.csv
+*_sauvegarde.py
+.env
+__pycache__/
+*.pyc
